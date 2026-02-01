@@ -1,0 +1,10 @@
+Place your logo image here (logo.png or logo.svg)
+The logo should match the description:
+- Dark navy blue (#1e3a8a) and golden yellow (#fbbf24) color scheme
+- Compass rose and map outline design
+- Text: "EAST END COURIERS" with "IG1" postal code
+
+Recommended formats: PNG (with transparency) or SVG
+Recommended size: 200-300px width for header use
+
+
